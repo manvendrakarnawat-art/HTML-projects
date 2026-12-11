@@ -1,1 +1,1 @@
-# HTML-projects
+# HTML-CSS-JAVASCRIPT projects
