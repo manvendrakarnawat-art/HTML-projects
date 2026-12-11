@@ -1,0 +1,21 @@
+#ball{
+width: 400px;
+height: 200px;
+margin: auto;
+
+}
+#dc{
+    background-color: rgb(155, 208, 190);
+    
+}
+
+#ab{
+    color: rgb(120, 120, 232);
+        padding: 25px;
+
+}
+
+#bc{
+    color: rgb(16, 27, 27);
+    padding: 15px;
+}

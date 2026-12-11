@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add students</title>
+    <link rel="stylesheet" href="Form.CSS">
+    <link rel="stylesheet" href="add_students.html">
+    <link rel="stylesheet" href="add_students.css">
+    <link rel="stylesheet" href="add_courses.html">
+    <link rel="stylesheet" href="reports.html">
+    <link rel="stylesheet" href="students.html">
+    <link rel="stylesheet" href="./index.HTML">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>Student Management System</span>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="./index.HTML" class="nav-item active">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="./students.html" class="nav-item">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+
+            <a href="./add_students.html" class="nav-item">
+                <i class="fa-solid fa-user-plus"></i>
+                <span>Add Student</span>
+            </a>
+
+            <a href="./reports.html" class="nav-item">
+                <i class="fa-regular fa-file-lines"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="./add_courses.html" class="nav-item">
+                <i class="fa-solid fa-gear"></i>
+                <span>Add courses</span>
+            </a>
+
+        </div>
+    </nav>
+
+
+
+
+    <div class="page">
+
+        <h1>Add New Student</h1>
+        <p class="subtitle">Fill in the details below to add a new student</p>
+
+        <form>
+
+            <!-- Personal Information -->
+            <h2>Personal Information</h2>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label>Full Name <span>*</span></label>
+                    <input id="fullname" type="text" placeholder="Enter full name">
+                </div>
+
+                <div class="field">
+                    <label>Email Address <span>*</span></label>
+                    <input id="email" type="email" placeholder="Enter email address">
+                </div>
+
+                <div class="field">
+                    <label>Mobile Number <span>*</span></label>
+                    <input id="mb" type="tel" placeholder="Enter mobile number">
+                </div>
+
+                <div class="field">
+                    <label>Date of Birth <span>*</span></label>
+                    <input id="dob" type="date">
+                </div>
+
+                <div class="field">
+                    <label>Gender <span>*</span></label>
+                    <select id="opts" >
+                        <option>Select gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Address <span>*</span></label>
+                    <input id="address" type="text" placeholder="Enter full address">
+                </div>
+
+            </div>
+
+
+            <!-- Academic Information -->
+            <h2>Academic Information</h2>
+
+            <div class="field course">
+                <label>Course <span>*</span></label>
+
+                <select id="sel" >
+                    <option>Select course</option>
+                    
+                    
+                </select>
+            </div>
+
+
+            <div class="date-grid">
+
+                <div class="field">
+                    <label>Start Date <span>*</span></label>
+                    <input id="dat" type="date">
+                </div>
+
+                <div class="field">
+                    <label>End Date</label>
+                    <input id="end" type="date">
+                </div>
+
+            </div>
+
+
+            <!-- Save Button -->
+            <div class="button-area">
+                <button onclick="tap()" type="submit"> &nbsp; Save Student</button>
+            </div>
+
+        </form>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="add_students.js"></script>
+
+</body>
+
+</html>

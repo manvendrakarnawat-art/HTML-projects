@@ -1,0 +1,584 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+   <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      padding: 30px 15px;
+      margin: 0;
+    }
+
+    .form-container {
+      width: 100%;
+      max-width: 550px;
+    }
+
+    /* Top Steps Header */
+    .steps-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 25px;
+      padding: 0 40px;
+      font-size: 14px;
+      color: #b0a4be;
+      font-weight: bold;
+    }
+
+    .steps-header .active {
+      color: #6a1b9a;
+    }
+
+    /* Form Fields */
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .main-label {
+      display: block;
+      font-weight: bold;
+      color: #4a154b;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .sub-label {
+      display: block;
+      font-size: 11px;
+      color: #6c5a75;
+      margin-top: 4px;
+    }
+
+    .row {
+      display: flex;
+      gap: 12px;
+    }
+
+    .col {
+      flex: 1;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #c9b8d9;
+      border-radius: 6px;
+      font-size: 13px;
+      outline: none;
+      color: #333;
+      background-color: #fff;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #6a1b9a;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    /* Radio Buttons */
+    .radio-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .radio-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: #6a1b9a;
+      cursor: pointer;
+    }
+
+    .radio-item input[type="radio"] {
+      accent-color: #6a1b9a;
+      margin: 0;
+    }
+
+    /* Submit Button */
+    .btn-container {
+      text-align: center;
+      margin-top: 25px;
+    }
+
+    .next-btn {
+      background-color: #5c187e;
+      color: #ffffff;
+      border: none;
+      padding: 10px 35px;
+      border-radius: 20px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .next-btn:hover {
+      background-color: #450c60;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="form-container">
+
+    <div class="steps-header">
+      <span class="active">Details</span>
+      <span>Declaration</span>
+    </div>
+
+    <form>
+      <div class="form-group">
+        <label class="main-label">Name</label>
+
+        <div class="row">
+          <div class="col">
+            <input type="text" id="pla" placeholder="">
+            <p id="pera"></p>
+            <span class="sub-label">First Name</span>
+          </div>
+          <div class="col">
+            <input id="tex" type="text">
+
+            <p id="box2"></p>
+            <span class="sub-label">Last Name</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="main-label">Address</label>
+
+        <input id="inp" type="text" style="margin-bottom: 4px;">
+
+        <p id="kp"></p>
+        <span class="sub-label" style="margin-bottom: 10px;">Street Address</span>
+        <input id="marg" type="text" style="margin-bottom: 4px;">
+
+        <p id="ft"></p>
+        <span class="sub-label" style="margin-bottom: 10px;">Address Line 2</span>
+        <button onclick="pm()" type="button">Click gere to save data in localstorage </button>
+        <p id="ty"></p>
+        <div class="row" style="margin-bottom: 10px;">
+          <div class="col">
+            <input type="text">
+            <span class="sub-label">City</span>
+          </div>
+          <div class="col">
+            <input type="text">
+            <span class="sub-label">State/Region/Province</span>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <input type="text">
+            <span class="sub-label">Postal / Zip Code</span>
+          </div>
+          <div class="col">
+            <select>
+              <option value=""></option>
+              <option value="India">India</option>
+              <option value="USA">USA</option>
+              <option value="Other">Other</option>
+            </select>
+            <span class="sub-label">Country</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="main-label">Phone</label>
+        <input type="tel" placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label class="main-label">Email</label>
+        <input type="email" placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label class="main-label">Date of birth</label>
+        <input type="date">
+        <span class="sub-label">dd-MMM-yyyy</span>
+      </div>
+
+      <div class="form-group">
+        <label class="main-label">Gender</label>
+        <div class="radio-group">
+          <label class="radio-item">
+            <input type="radio" name="gender" value="male"> Male
+          </label>
+          <label class="radio-item">
+            <input type="radio" name="gender" value="female"> Female
+          </label>
+          <label class="radio-item">
+            <input type="radio" name="gender" value="rather_not_say"> Rather not say
+          </label>
+          <label class="radio-item">
+            <input type="radio" name="gender" value="other"> Other
+          </label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="main-label">Education</label>
+        <input type="text" placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label class="main-label">Relationship Status</label>
+        <input type="text" placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label class="main-label">Family history and dynamics</label>
+        <textarea rows="4"></textarea>
+      </div>
+
+      <div class="btn-container">
+        <button type="submit" class="next-btn">Next</button>
+      </div>
+    </form>
+
+  </div> -->
+/
+<!-- 
+  <div class="form-container">
+    
+    <!-- Top Details / Declaration -->
+<!-- <div class="steps-header">
+      <span class="active">Details</span>
+      <span>Declaration</span>
+    </div> -->
+
+<!-- <form> -->
+<!-- 1. Name: First Name & Last Name (Line 1) -->
+<!-- <div class="form-group">
+        <label class="main-label">Name</label>
+        <div class="row">
+          <div class="col">
+            <input id="nam"  type="text" placeholder="Enter first name">
+            <span class="sub-label">First Name</span>
+          </div>
+          <div class="col">
+            <input type="text" id="last" placeholder="Enter last name">
+            <span class="sub-label">Last Name</span>
+          </div>
+        </div>
+      </div> -->
+
+<!-- Address Section -->
+<!-- <div class="form-group">
+        <label class="main-label">Address</label>
+         -->
+<!-- 2. Street Address (Line 2) -->
+<!-- <div class="mb-2">
+          <input type="text" id="str" placeholder="Enter street Address">
+          <span class="sub-label">Street Address</span>
+        </div> -->
+
+<!-- 3. Address Line 2 (Line 3) -->
+<!-- <div class="mb-2">
+          <input type="text" id="line2" placeholder="Enter address line 2">
+          <span class="sub-label">Address Line 2</span>
+        </div> -->
+
+<!-- 4. City & State (Line 4) -->
+<!-- <div class="row mb-2">
+          <div class="col">
+            <input id="cit" placeholder="Enter your city" type="text">
+            <span class="sub-label">City</span>
+          </div>
+          <div class="col">
+            <input id="stat" placeholder="Enter yout state " type="text">
+            <span class="sub-label">State/Region/Province</span>
+          </div>
+        </div>
+
+<button type="submit" id="btn" onclick="hy()" >Submit</button> 
+
+      </div>
+    </form>
+
+  </div> -->
+
+
+
+<!-- 
+   <form> 
+  <!-- 1. Name: First Name & Last Name (Line 1) -->
+<!--<div class="form-group">
+        <label class="main-label">Name</label>
+        <div class="row">
+          <div class="col">
+            <input id="nam"  type="text" placeholder="Enter first name">
+            <span class="sub-label">First Name</span>
+          </div>
+          <div class="col">
+            <input type="text" id="last" placeholder="Enter last name">
+            <span class="sub-label">Last Name</span>
+          </div>
+        </div>
+      </div> 
+
+  <!-- Address Section -->
+<!-- <div class="form-group">
+        <label class="main-label">Address</label>
+         
+  <!-- 2. Street Address (Line 2) -->
+<!-- <div class="mb-2">
+          <input type="text" id="str" placeholder="Enter street Address">
+          <span class="sub-label">Street Address</span>
+        </div>  -->
+
+<!-- 3. Address Line 2 (Line 3) -->
+<!-- <div class="mb-2">
+          <input type="text" id="line2" placeholder="Enter address line 2">
+          <span class="sub-label">Address Line 2</span>
+        </div>  -->
+
+<!-- 4. City & State (Line 4) -->
+<!-- <div class="row mb-2">
+          <div class="col">
+            <input id="cit" placeholder="Enter your city" type="text">
+            <span class="sub-label">City</span>
+          </div>
+          <div class="col">
+            <input id="stat" placeholder="Enter yout state " type="text">
+            <span class="sub-label">State/Region/Province</span>
+          </div>
+        </div> -->
+
+<!-- <button type="submit" id="btn" onclick="hy()" >Submit</button>  -->
+<!-- 
+      </div>
+    </form>
+
+  </div> 
+
+  -->
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Form Section</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      padding: 30px 15px;
+      margin: 0;
+    }
+
+    .form-container {
+      width: 100%;
+      max-width: 550px;
+    }
+
+    /* Top Steps Header */
+    .steps-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 25px;
+      padding: 0 40px;
+      font-size: 14px;
+      color: #b0a4be;
+      font-weight: bold;
+    }
+
+    .steps-header .active {
+      color: #6a1b9a;
+    }
+
+    /* Form Fields */
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .main-label {
+      display: block;
+      font-weight: bold;
+      color: #4a154b;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .sub-label {
+      display: block;
+      font-size: 11px;
+      color: #6c5a75;
+      margin-top: 4px;
+    }
+
+    .row {
+      display: flex;
+      gap: 12px;
+    }
+
+    .col {
+      flex: 1;
+    }
+
+    input[type="text"],
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #c9b8d9;
+      border-radius: 6px;
+      font-size: 13px;
+      outline: none;
+      color: #333;
+      background-color: #fff;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: #6a1b9a;
+    }
+
+    .mb-2 {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="form-container">
+
+    <!-- Top Details / Declaration -->
+    <div class="steps-header">
+      <span class="active">Details</span>
+      <span>Declaration</span>
+    </div>
+
+    <form>
+      <!-- 1. Name: First Name & Last Name (Line 1) -->
+      <div class="form-group">
+        <label class="main-label">Name</label>
+        <div class="row">
+          <div class="col">
+            <input id="nam" type="text" placeholder="Enter first name">
+            <span class="sub-label">First Name</span>
+          </div>
+          <div class="col">
+            <input id="last" type="text">
+            <span class="sub-label">Last Name</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Address Section -->
+      <div class="form-group">
+        <label class="main-label">Address</label>
+
+        <!-- 2. Street Address (Line 2) -->
+        <div class="mb-2">
+          <input id="str" type="text">
+          <span class="sub-label">Street Address</span>
+        </div>
+
+        <!-- 3. Address Line 2 (Line 3) -->
+        <div class="mb-2">
+          <input id="line2" type="text">
+          <span class="sub-label">Address Line 2</span>
+        </div>
+
+        <!-- 4. City & State (Line 4) -->
+        <div class="row mb-2">
+          <div class="col">
+            <input id="cit" type="text">
+            <span class="sub-label">City</span>
+          </div>
+          <div class="col">
+            <input id="stat" type="text">
+            <span class="sub-label">State/Region/Province</span>
+          </div>
+        </div>
+
+        <!-- 5. Postal Code & Country (Line 5) -->
+        <div class="row">
+          <div class="col">
+            <input id="pc" type="text">
+            <span class="sub-label">Postal / Zip Code</span>
+          </div>
+          <div class="col">
+            <select id="desh" >
+              <option  value=""></option>
+              <option value="India">India</option>
+              <option value="USA">USA</option>
+              <option value="UK">UK</option>
+            </select>
+            <span class="sub-label">Country</span>
+          </div>
+        </div>
+      </div>
+    </form>
+    <button type="button" onclick="hy()">SAVE</button>
+  </div>
+
+  <table>
+    
+  </table>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="Form.js"></script>
+
+</body>
+
+</html>

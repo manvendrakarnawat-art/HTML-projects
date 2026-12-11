@@ -1,0 +1,24 @@
+#tabl{
+    width: 400px;
+height: 200px;
+margin: auto;
+}
+
+#row{
+    background-color: rgb(184, 214, 214);
+}
+
+#data1{
+    color: rgb(37, 58, 51);
+    padding: 35px;
+}
+#data2{
+color: rgb(37, 58, 51);
+    padding: 35px;
+
+}
+#data3{
+    color: rgb(37, 58, 51);
+    padding: 35px;
+}
+

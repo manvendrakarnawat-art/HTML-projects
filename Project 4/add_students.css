@@ -1,0 +1,178 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: white;
+    font-family: Arial, sans-serif;
+    color: #222;
+        
+
+}
+
+.page {
+    width: 94%;
+    margin: 25px auto;
+}
+
+
+/* Heading */
+
+h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: 8px;
+    margin-bottom: 72px;
+    color: #777;
+    font-size: 16px;
+}
+
+
+/* Section Heading */
+
+h2 {
+    margin: 0 0 42px;
+    color: #1769a8;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/* Personal Information */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 36px;
+    row-gap: 38px;
+
+    margin-bottom: 65px;
+}
+
+
+/* Labels */
+
+.field label {
+    display: block;
+    margin-bottom: 13px;
+
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.field label span {
+    color: #c23b56;
+}
+
+
+/* Input and Select */
+
+input,
+select {
+    width: 100%;
+    height: 54px;
+
+    padding: 0 16px;
+
+    border: 1px solid #e2e2e2;
+    border-radius: 3px;
+
+    background-color: white;
+
+    font-size: 16px;
+    color: #333;
+
+    outline: none;
+}
+
+input::placeholder {
+    color: #888;
+}
+
+
+/* Course */
+
+.course {
+    width: 67%;
+    margin-bottom: 32px;
+}
+
+
+/* Start & End Date */
+
+.date-grid {
+    width: 67%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 36px;
+}
+
+
+/* Button */
+
+.button-area {
+    display: flex;
+    justify-content: flex-end;
+
+    margin-top: 45px;
+    padding-bottom: 10px;
+}
+
+button {
+    border: none;
+    border-radius: 5px;
+
+    background-color: #086bea;
+    color: white;
+
+    padding: 15px 25px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #075dcb;
+}
+
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .form-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .course,
+    .date-grid {
+        width: 100%;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .page {
+        width: 90%;
+    }
+
+    .form-grid,
+    .date-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .subtitle {
+        margin-bottom: 45px;
+    }
+}
