@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Smart To-Do List</title>
+  <link rel="stylesheet" href="todo.css">
+</head>
+
+<body>
+
+  <div class="main-heading">Overall Task Report :</div>
+
+  <div class="app-container">
+
+
+    <div class="header">
+      <h1>📋 Smart To-Do List</h1>
+      <p>Organize your tasks and stay productive!</p>
+    </div>
+
+
+    <div class="input-section">
+      <div class="input-group">
+        <label>Task Title</label>
+        <input id="title" type="text" placeholder="e.g. Study JavaScript">
+      </div>
+      <div class="input-group">
+        <label>Task Description</label>
+        <input id="description" type="text" placeholder="e.g. Learn DOM manipulation and Events">
+      </div>
+      <button onclick="gem()" type="submit" class="btn-add">+ Add Task</button>
+    </div>
+
+    <div id="dab">
+
+      <span id="allta">All tasks</span>
+      <p id="complete">Completed tasks</p>
+    </div>
+    <div id="dinda">
+
+      <div id="all_tasks"></div>
+
+      <div id="complat"></div>
+    </div>
+
+
+    <div class="status-container">
+      <div class="status-item">
+        <span style="font-size: 20px;">📋</span>
+        <div>
+          Total Tasks
+          <span id="total_tasks" class="number">5</span>
+        </div>
+      </div>
+      <div class="status-item">
+        <span style="font-size: 20px;">🕒</span>
+        <div>
+          Pending Tasks
+          <span id="pending_tasks" class="number">3</span>
+        </div>
+      </div>
+      <div class="status-item">
+        <span style="font-size: 20px; color: #2e7d32;">✔</span>
+        <div>
+          Completed Tasks
+          <span id="countcmp" class="number">2</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <script src="todo.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,375 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f7fb;
+  margin: 0;
+  padding: 30px;
+}
+
+.main-heading {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* मुख्य कार्ड कंटेनर */
+.app-container {
+  background-color: #ffffff;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* हेडर */
+.header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.header p {
+  color: #7a869a;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* टास्क इनपुट सेक्शन */
+.input-section {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  align-items: flex-end;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.input-group label {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.input-group input {
+  padding: 10px 14px;
+  border: 1px solid #dfe1e6;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  color: #333;
+}
+
+.btn-add {
+  background-color: #3b50df;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 22px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  height: 38px;
+}
+
+/* दो कॉलम लेआउट */
+.columns-container {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.column {
+  flex: 1;
+}
+
+.column-title {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 50%;
+  color: white;
+}
+
+.badge-blue {
+  background-color: #3b50df;
+}
+
+.badge-green {
+  background-color: #2e7d32;
+}
+
+/* टास्क कार्ड */
+.task-card {
+  background-color: #ffffff;
+  border: 1px solid #eaedf1;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.circle-icon {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.check-icon {
+  width: 18px;
+  height: 18px;
+  background-color: #2e7d32;
+  color: white;
+  border-radius: 50%;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.task-text h4 {
+  margin: 0;
+  font-size: 13px;
+  color: #222;
+}
+
+.task-text p {
+  margin: 3px 0 0 0;
+  font-size: 11px;
+  color: #777;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-complete {
+  background-color: transparent;
+  border: 1px solid #c8e6c9;
+  color: #2e7d32;
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background-color: transparent;
+  border: 1px solid #ffcdd2;
+  color: #d32f2f;
+  padding: 4px 6px;
+  font-size: 11px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* नीचे के स्टेटस बॉक्स */
+.status-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: #555;
+}
+
+.status-item span.number {
+  font-weight: bold;
+  font-size: 14px;
+  color: #222;
+  display: block;
+}
+
+
+
+#box1 {
+  text-align: start;
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+
+}
+
+#data1 {
+  margin-bottom: 2px;
+  font-size: small;
+  font-weight: 700;
+
+}
+
+#data2 {
+  font-size: small;
+  font-weight: 100;
+  margin-top: 0;
+}
+
+
+
+
+#dabba1 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+border: 2px solid rgb(32, 175, 99);
+ margin-bottom: 10px; 
+padding: 10px;
+width: 335px;
+height: auto;
+border-radius: 10px;
+
+}
+
+#duo2 {
+  /* margin-left: 66px; */
+  display: flex;
+  gap: 21px;
+}
+
+#duo {
+  margin-top:-13px;
+}
+
+#btna {
+  height: 27px;
+  border-radius: 5px;
+  border: 0;
+
+}
+
+#desc {
+  font-weight: lighter;
+  margin-top: -15px;
+
+}
+
+#do{
+  width: 200px;
+  
+  
+}
+
+#about{
+  margin-top: -10px;
+  font-weight: lighter;
+}
+
+#buttn{
+  margin-left: 95px;
+  border: 0px solid black;
+  border-radius: 5px;
+  margin-top: 40px;
+  
+}
+
+#baksa1{
+  display: flex;
+   padding: 10px;
+  border: 2px solid rgb(83, 187, 64);
+  width: 362px;
+ margin-bottom: 15px;
+ height: 80px;
+border-radius: 10px;
+}
+
+#dinda{
+  display: flex;
+  gap: 19px;
+ color: #2e7d32;
+}
+
+#dab{
+  display: flex;
+  flex-direction: row;
+}
+
+#complete{
+  margin-left: 323px;
+  /* margin-top: -10px; */
+  
+}
+#allta{
+  margin-top: -10px;
+}
+
+#heading{
+
+  margin-top: 0px;
+}
+
+#khatka{
+  margin-top: 15px;
+}
+
+#all_tasks{
+/* border: 2px solid rgb(83, 185, 32); */
+/* padding: 10px; */
+width: 360px;
+
+}
+
+#desc{
+  overflow-wrap: break-word ;
+
+}
+.button{
+  background-color: #6dbb71;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+  .app-container {
+    max-width: 100%;
+  }
+  .column{
+    flex-basis: 100%;
+  }
+}
